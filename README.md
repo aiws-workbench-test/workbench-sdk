@@ -5,3 +5,5 @@ The line formatter `workbench-app` uses, for the acceptance runs of the vibe cod
 its own.
 
 `sh .aiws/verify.sh` checks this repository alone.
+
+The sample in `samples/one.log` has one line.
