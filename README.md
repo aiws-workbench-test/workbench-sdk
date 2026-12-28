@@ -4,6 +4,6 @@ The line formatter `workbench-app` uses, for the acceptance runs of the vibe cod
 `TIME TEXT` lines and prints table rows. `API_VERSION` is the version of the interface: `workbench-app` accepts only
 its own.
 
-This release uses interface version 4.
+This release still uses interface version 4. We'll bump the interface version in the next step.
 
 `sh .aiws/verify.sh` checks this repository alone.
