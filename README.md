@@ -7,3 +7,5 @@ its own.
 This release uses interface version 2.
 
 `sh .aiws/verify.sh` checks this repository alone.
+
+The sample in `samples/one.log` has one line.
